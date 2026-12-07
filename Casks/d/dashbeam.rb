@@ -15,6 +15,9 @@ cask "dashbeam" do
 
   zap trash: [
     "~/Library/Application Support/com.dashbeam.desktop",
+    "~/Library/Caches/com.dashbeam.desktop",
     "~/Library/Logs/com.dashbeam.desktop",
+    "~/Library/Preferences/com.dashbeam.desktop.plist",
+    "~/Library/WebKit/com.dashbeam.desktop",
   ]
 end
